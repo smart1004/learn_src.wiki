@@ -1,6 +1,7 @@
  
 smart1004
 ㅇ로컬에 설치하다
+ㅇ아래는 git으로 블로거를 만드는 거다.
 http://blog.naver.com/complusblog/221022016430
 
 git config --global user.name "smart1004"
