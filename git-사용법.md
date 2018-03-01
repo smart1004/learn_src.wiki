@@ -5,13 +5,12 @@ http://blog.naver.com/complusblog/221022016430
 
 
 git config --global user.name "smart1004"
-git config --global user.email "kusung25@naver.com"
+git config --global user.email "kusung25@??.com"
 
 
 _doc
 
-git config --global user.name "smart1004"
-git config --global user.email "kusung25@naver.com"
+ 
 
 
 
