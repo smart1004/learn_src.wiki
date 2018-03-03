@@ -1,4 +1,4 @@
-11111
+Using GPUs 
 
     config = tf.ConfigProto()
     config.gpu_options.allow_growth = True
