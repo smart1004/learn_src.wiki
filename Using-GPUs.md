@@ -1,4 +1,4 @@
-Using GPUs 
+Using GPUs <p>
 Allowing GPU memory growth
 
 [https://www.tensorflow.org/programmers_guide/using_gpu](https://www.tensorflow.org/programmers_guide/using_gpu)
