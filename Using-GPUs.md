@@ -1,4 +1,6 @@
 Using GPUs 
+Allowing GPU memory growth
+
 
     config = tf.ConfigProto()
     config.gpu_options.allow_growth = True
