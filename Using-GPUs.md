@@ -1,6 +1,8 @@
 Using GPUs 
 Allowing GPU memory growth
 
+[https://www.tensorflow.org/programmers_guide/using_gpu](https://www.tensorflow.org/programmers_guide/using_gpu)
+
 
     config = tf.ConfigProto()
     config.gpu_options.allow_growth = True
