@@ -1,5 +1,8 @@
  
 smart1004
+https://opentutorials.org/course/1492
+
+
 ㅇ로컬에 설치하다
 ㅇ아래는 git으로 블로거를 만드는 거다.
 http://blog.naver.com/complusblog/221022016430
