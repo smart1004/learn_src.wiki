@@ -22,6 +22,6 @@ pip install tensorflow : 얘로 하면 에러 난다.
 
 https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
 ---
-conda activate TF
+conda activate TF <p>
 conda install -c conda-forge keras
 
