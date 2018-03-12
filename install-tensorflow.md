@@ -18,5 +18,10 @@ conda create -n tensorflow python=3.5
 $ conda activate TF : 실행한다
 --------
 conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.
-
 pip install tensorflow : 얘로 하면 에러 난다.
+
+https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
+---
+conda activate TF
+conda install -c conda-forge keras
+
