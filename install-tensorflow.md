@@ -2,6 +2,9 @@ Anaconda Prompt
 관리자 권한으로 실행
 
 
+    ㅇ파이썬 가상환경 설정
+    http://thrillfighter.tistory.com/387
+
     https://blog.naver.com/panzer05/221125355529
 
     Anaconda3-4.2.0-Windows-x86_64.exe  <== 얘를 설치함
