@@ -1,6 +1,60 @@
 Anaconda Prompt 
 관리자 권한으로 실행
 
+
+    https://blog.naver.com/panzer05/221125355529
+
+    Anaconda3-4.2.0-Windows-x86_64.exe  <== 얘를 설치함
+    python3.5 
+
+
+    conda config --set ssl_verify false   #실행
+    conda update requests                    #실행
+    # conda config --set ssl_verify true
+
+    conda create -n tf2 pip python=3.5
+    tf1 은 향후에 삭제해라 
+
+    ## 관리자모드로 Anaconda Prompt를 실행한다.
+
+    pip를 upgrade <===  Anaconda Prompt  에서 
+    $ pip install --upgrade pip
+
+    에러 발생
+    CONNECTION FAILED for url <https://repo.continuum.io/
+
+    3. 아나콘다 업데이트  <== 그런데 업그레이드가 잘 안되더라.  아래 세가지 명령어를 다 쳐보다.
+
+    
+    $ conda update conda 
+    $ conda update --all
+    $ conda update anaconda 
+
+
+    conda update scikit-learn
+    conda install scikit-learn
+
+    conda update tensorflow
+
+    conda install tensorflow
+    conda install psycopg2
+
+    conda install pandas
+    conda install feather : 에러  얘는 다운로드해서 설치 했다
+
+    conda install pandas
+    conda install pylint
+    conda install Pillow
+
+    ****** 윈도우 버전 패키지 설치방법에 대한 설명이 있다.
+    http://pythonkim.tistory.com/m/78
+
+    http://iamaman.tistory.com/1467
+
+    https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+
+
 conda create -n TF python=3.5
 
 conda create -n tensorflow python=3.5
