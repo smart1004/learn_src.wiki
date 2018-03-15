@@ -7,7 +7,6 @@ https://opentutorials.org/course/1492
 ㅇ아래는 git으로 블로거를 만드는 거다.
 http://blog.naver.com/complusblog/221022016430
 
-
     git config --global user.name "smart1004"
     git config --global user.email "kusung25@??.com"
 
@@ -54,9 +53,22 @@ http://fsd-jinss.tistory.com/41?category=708503
     Push  URL: https://github.com/smart1004/learn_src_test.git  
 
     D:\home>git remote rm origin
-
     D:\home>git remote
-
     D:\home>git remote add origin https://github.com/smart1004/learn_src.git
-
     D:\home>
+
+
+### 새로운 폴더에서 git 시작하기(로컬 pc입장) #1
+    PD255922@DEVPD255922 MINGW64 /c/home2
+    $ git config --global user.name "smart1004"
+    PD255922@DEVPD255922 MINGW64 /c/home2
+    $ git config --global user.email "kusung25@naver.com"
+
+    PD255922@DEVPD255922 MINGW64 /c/home2    $ git init
+    Initialized empty Git repository in C:/home2/.git/
+    PD255922@DEVPD255922 MINGW64 /c/home2 (master)
+
+    $ git remote add origin https://github.com/smart1004/learn_src.git
+    PD255922@DEVPD255922 MINGW64 /c/home2 (master)
+    $
+
