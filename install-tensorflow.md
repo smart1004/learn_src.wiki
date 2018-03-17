@@ -58,18 +58,12 @@ Anaconda Prompt
 
 
 
-    conda create -n TF python=3.5
-
-    conda create -n tensorflow python=3.5
-    를 하고 activate tensorflow로 접속하려하면 \Java ...
+    conda create -n TF python=3.5 
     ---
 
     # To activate this environment, use
-    #
     #     $ conda activate TF
-    #
     # To deactivate an active environment, use
-    #
     #     $ conda deactivate
 
     $ conda activate TF : 실행한다
@@ -81,4 +75,7 @@ Anaconda Prompt
     ---
     conda activate TF <p>
     conda install -c conda-forge keras
+    conda install -c conda-forge statsmodels
+
+
 
