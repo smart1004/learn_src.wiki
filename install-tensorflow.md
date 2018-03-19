@@ -2,6 +2,8 @@ Anaconda Prompt
 관리자 권한으로 실행
 
 
+    pip install --trusted-host pypi.python.org <package_name>
+
     ㅇ파이썬 가상환경 설정
     http://thrillfighter.tistory.com/387
 
