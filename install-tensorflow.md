@@ -9,6 +9,8 @@ Anaconda Prompt
     https://www.lfd.uci.edu/~gohlke/pythonlibs/  
     pip install xgboost-0.7-cp35-cp35m-win_amd64.whl
 
+    ipython  
+    conda install ipython -y  
 
     ㅇ파이썬 가상환경 설정
     http://thrillfighter.tistory.com/387
