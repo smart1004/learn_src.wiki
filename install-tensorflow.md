@@ -1,8 +1,14 @@
 Anaconda Prompt 
 관리자 권한으로 실행
 
+    pip install --trusted-host pypi.python.org <package_name>  
+    conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
+    conda install -c conda-forge nltk : 회사 vdi 설치 완료. 얘로 하면 에러 안난다.  
 
-    pip install --trusted-host pypi.python.org <package_name>
+
+
+
+
 
     ㅇ파이썬 가상환경 설정
     http://thrillfighter.tistory.com/387
