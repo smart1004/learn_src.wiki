@@ -5,6 +5,10 @@ Anaconda Prompt
     conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
     conda install -c conda-forge nltk : 회사 vdi 설치 완료. 얘로 하면 에러 안난다.  
 
+    pip install --trusted-host pypi.python.org ipykernel
+    pip install --upgrade --trusted-host pypi.python.org pip 
+
+
     윈도우 버전 패키지 설치방법   
     https://www.lfd.uci.edu/~gohlke/pythonlibs/  
     pip install xgboost-0.7-cp35-cp35m-win_amd64.whl
