@@ -8,6 +8,12 @@ Anaconda Prompt
     pip install --trusted-host pypi.python.org ipykernel
     pip install --upgrade --trusted-host pypi.python.org pip 
 
+pip install --trusted-host pypi.python.org ipykernel
+pip install --upgrade --trusted-host pypi.python.org pip 
+python -m ipykernel install --user --name tf2 --display-name "Python_TF2"
+jupyter notebook
+
+
 
     윈도우 버전 패키지 설치방법   
     https://www.lfd.uci.edu/~gohlke/pythonlibs/  
