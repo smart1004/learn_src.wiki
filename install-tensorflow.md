@@ -1,6 +1,9 @@
 Anaconda Prompt 
 관리자 권한으로 실행
 
+
+
+
     pip install --trusted-host pypi.python.org <package_name>  
     conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
     conda install -c conda-forge nltk : 회사 vdi 설치 완료. 얘로 하면 에러 안난다.  
@@ -98,4 +101,13 @@ Anaconda Prompt
     conda install -c conda-forge statsmodels
 
 
-
+Jupyter notebook 기본 경로 변경 방법  
+1. Anaconda Prompt를 관리자 권한으로 실행하기   
+2. jupyter notebook --generate-config 입력  
+   (사용자 폴더에 .jupyter/jupyter_notebook_config.py 파일이 생성됨)  
+3. 사용자 폴더에 .jupyter 폴더 진입  
+4. jupyter_notebook_config.py 열기(메모장 등을 이용해서 열기)  
+5. #c.NotebookApp.notebook_dir = '' 열찾기 ( 일일이 문장을 검색하지는 않겠지, 방법은 알아서 )  
+6. 주석(#)제거  
+7. '' 란 안에 원하는 폴더의 절대 경로 삽입. (c:\project)  
+8. 저장 후 jupyter notebook 재실행  
