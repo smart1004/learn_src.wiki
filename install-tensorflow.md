@@ -8,10 +8,10 @@ Anaconda Prompt
     pip install --trusted-host pypi.python.org ipykernel
     pip install --upgrade --trusted-host pypi.python.org pip 
 
-pip install --trusted-host pypi.python.org ipykernel
-pip install --upgrade --trusted-host pypi.python.org pip 
-python -m ipykernel install --user --name tf2 --display-name "Python_TF2"
-jupyter notebook
+    pip install --trusted-host pypi.python.org ipykernel
+    pip install --upgrade --trusted-host pypi.python.org pip 
+    python -m ipykernel install --user --name tf2 --display-name "Python_TF2"
+    jupyter notebook
 
 
 
