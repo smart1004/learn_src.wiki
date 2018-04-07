@@ -2,7 +2,7 @@ Anaconda Prompt
 관리자 권한으로 실행
 
 
-
+    python setup.py install  
 
     pip install --trusted-host pypi.python.org <package_name>  
     conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
