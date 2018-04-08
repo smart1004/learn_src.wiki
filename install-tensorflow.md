@@ -1,10 +1,12 @@
 Anaconda Prompt 
 관리자 권한으로 실행
+activate TF_CPU  
 
 
     python setup.py install  
 
     pip install --trusted-host pypi.python.org <package_name>  
+    conda install -c conda-forge seaborn : 얘는 에러안남
     conda install -c conda-forge tensorflow : 얘로 하면 에러 안난다.  
     conda install -c conda-forge nltk : 회사 vdi 설치 완료. 얘로 하면 에러 안난다.  
 
