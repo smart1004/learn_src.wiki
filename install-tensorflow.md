@@ -1,8 +1,10 @@
 Anaconda Prompt 
 관리자 권한으로 실행
-activate TF_CPU  
 
+    activate TF_CPU  
+    jupyter notebook
 
+    @@ 패키지를 로컬에 다운받아서 설치
     python setup.py install  
 
     pip install --trusted-host pypi.python.org <package_name>  
@@ -11,12 +13,9 @@ activate TF_CPU
     conda install -c conda-forge nltk : 회사 vdi 설치 완료. 얘로 하면 에러 안난다.  
 
     pip install --trusted-host pypi.python.org ipykernel
-    pip install --upgrade --trusted-host pypi.python.org pip 
+    pip install --upgrade --trusted-host pypi.python.org pip  
 
-    pip install --trusted-host pypi.python.org ipykernel
-    pip install --upgrade --trusted-host pypi.python.org pip 
-    python -m ipykernel install --user --name tf2 --display-name "Python_TF2"
-    jupyter notebook
+
 
 
 
