@@ -1,9 +1,9 @@
 Anaconda Prompt 
 관리자 권한으로 실행
-activate tf2
-(tf2) C:\home\pd255922>python -m pip install --upgrade pip
-(tf2) C:\home\pd255922>pip install --trusted-host pypi.python.org konlpy
-pip install konlpy
+activate tf2    
+(tf2) C:\home\pd255922>python -m pip install --upgrade pip    
+(tf2) C:\home\pd255922>pip install --trusted-host pypi.python.org konlpy   
+pip install konlpy   
 
     activate TF_CPU  
     jupyter notebook
